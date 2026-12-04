@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom';
 import { localRoutes } from '@/data/siteRoutes';
 const nearby = ['umbara', 'pinheirinho', 'sitio-cercado', 'xaxim', 'capao-raso', 'novo-mundo', 'tatuquara', 'ganchinho'];
 const localVisitTips: Record<string, string> = {
+  "Sítio Cercado": "Se você precisa levar um par para conserto, leve o estojo e, se houver, a peça que se soltou. Antes de sair, confirme por telefone se a loja consegue avaliar o modelo e se você precisa deixar os óculos. Se usa esse par todos os dias, pergunte quando poderá buscá-lo e leve o reserva, se tiver.",
+  "Xaxim": "Antes de trocar a armação de um par que ainda usa, leve os óculos à loja e diga se pretende manter as lentes atuais. A equipe precisa avaliar se elas são compatíveis com a nova armação. Peça que anotem no orçamento o que será reaproveitado e o que precisará ser trocado.",
   "Santa Felicidade": "Para escolher seus óculos com calma, escreva duas ou três situações do dia a dia em que você mais os usa: ler etiquetas, acompanhar a televisão ou sair para caminhar. Leve a anotação junto com a receita e os óculos atuais. Na loja, peça para experimentar a armação sentado e conte onde o par antigo incomoda ou escorrega.",
   "Bairro Alto": "Se for outra pessoa quem vai ajudar a retirar os óculos, anote o nome de quem fez o pedido e ligue antes para saber o que levar. Na entrega, guarde o telefone da ótica junto do estojo. Se a armação ficar frouxa ou apertar atrás das orelhas, descreva onde ela incomoda e pergunte como combinar um ajuste.",
   "Cajuru": "Se você usa um par para leitura e outro para sair, leve os dois identificados no estojo. Conte quais tarefas faz com cada um, como ler contas, ver a TV ou caminhar. Assim fica mais fácil explicar o que você quer manter ou mudar nos óculos novos.",
@@ -12,6 +14,8 @@ const localVisitTips: Record<string, string> = {
   "Campo Comprido": "Para quem alterna entre artesanato, leitura e televisão, vale anotar a distância em que costuma usar os óculos. Se o problema aparece em uma tarefa específica, como enxergar os detalhes de uma costura, leve um exemplo do material para explicar a dificuldade no atendimento."
 };
 const localVisitTipHeadings: Record<string, string> = {
+  "Sítio Cercado": "Antes de sair para avaliar um conserto",
+  "Xaxim": "Quer trocar só a armação?",
   "Cajuru": "Separe os óculos que você usa",
   "Portão": "Experimente a armação com seu aparelho auditivo",
   "Capão Raso": "Compare as propostas com calma",
@@ -23,7 +27,7 @@ export default function VisitGuide({ name, city = false }: { name?: string; city
   const origin = name ? `${name}, ${city ? 'PR' : 'Curitiba, PR'}` : '';
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent('Ótica Gouveia, Rua Nicola Pellanda, 1286, Curitiba, PR')}${origin ? `&origin=${encodeURIComponent(origin)}` : ''}`;
   return <section className="visit-guide" aria-labelledby="visit-title">
-    <div className="visit-heading"><span>UMA LOJA NO UMBARÁ</span>
+    <div className="visit-heading"><span>{name === "Sítio Cercado" || name === "Xaxim" ? "LOJA NA RUA NICOLA PELLANDA" : "UMA LOJA NO UMBARÁ"}</span>
       <h2 id="visit-title">{name ? `Sua visita saindo de ${name}` : 'Perto da sua rotina, no sul de Curitiba'}</h2>
       <p>Rua Nicola Pellanda, 1286 — Pinheirinho, Curitiba. As páginas de bairros e cidades orientam quem vem até este endereço; não representam filiais.</p>
     </div>
