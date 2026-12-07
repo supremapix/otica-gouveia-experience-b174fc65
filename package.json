@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-repair.tsx --outDir .prerender && node scripts/prerender-repair.mjs",
+    "build": "vite build && vite build --ssr src/entry-repair.tsx --outDir .prerender && node scripts/prerender-repair.mjs && vite build --ssr src/entry-pages.tsx --outDir .prerender-pages && node scripts/prerender-pages.mjs",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview"

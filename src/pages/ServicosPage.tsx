@@ -6,7 +6,8 @@ import VisiofficeSection from '../components/VisiofficeSection';
 import HowToBuySection from '../components/HowToBuySection';
 import PageHero from '../components/PageHero';
 import { ScanEye, Layers, Glasses, Wrench, Store, MapPin, CreditCard, CheckCircle, MessageCircle, Zap } from 'lucide-react';
-import { SITE_URL, createWebPageSchema, createOpticianSchema, createBreadcrumbSchema, createServiceSchema } from '../utils/schemas';
+import { Link } from 'react-router-dom';
+import { SITE_URL, createWebPageSchema, createOpticianSchema, createBreadcrumbSchema, createServiceSchema, createFAQSchema } from '../utils/schemas';
 
 const WHATSAPP_URL = "https://api.whatsapp.com/send?phone=5541991610663&text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20%C3%93tica%20Gouveia.";
 
@@ -74,6 +75,39 @@ const services = [
   },
 ];
 
+const faqs = [
+  {
+    question: 'O que é a medição Visioffice 3?',
+    answer:
+      'É a tecnologia da Essilor que mede com precisão a distância pupilar, a altura de montagem, o ângulo pantoscópico e a distância de leitura, para que as lentes fiquem perfeitamente calibradas para o seu rosto. A medição leva poucos minutos e é feita na loja, na Rua Nicola Pellanda, 1286 — Umbará, Curitiba.',
+  },
+  {
+    question: 'Vocês consertam óculos?',
+    answer:
+      'Sim. Fazemos troca de plaquetas e parafusos, solda em armações metálicas, limpeza ultrassônica, ajuste de haste e conserto de óculos. O ajuste de armação é gratuito — fale com a gente no WhatsApp (41) 99161-0663.',
+  },
+  {
+    question: 'Quais marcas de lentes vocês trabalham?',
+    answer:
+      'Trabalhamos com Essilor (Varilux e Crizal), Zeiss e Hoya: lentes monofocais, multifocais, antirreflexo, blue control e fotossensíveis, inclusive de alto índice (1.67, 1.74 e 1.76).',
+  },
+  {
+    question: 'Preciso de receita para fazer óculos de grau?',
+    answer:
+      'Sim. Traga sua receita médica e venha à loja para a medição presencial com o Visioffice 3 — essa etapa garante que as lentes fiquem alinhadas aos seus olhos.',
+  },
+  {
+    question: 'Como retiro meus óculos?',
+    answer:
+      'A retirada é presencial na loja, na Rua Nicola Pellanda, 1286 — Umbará, Curitiba. Avisamos pelo WhatsApp assim que os óculos ficam prontos e fazemos a conferência e o ajuste na entrega.',
+  },
+  {
+    question: 'Quais são as formas de pagamento?',
+    answer:
+      'Parcelamos em até 10x sem juros no cartão de crédito, aceitamos PIX com desconto e temos condições especiais para aposentados, estudantes e professores. Consulte a equipe no WhatsApp.',
+  },
+];
+
 const ServicosPage = () => {
   const url = `${SITE_URL}/servicos`;
   const structuredData = {
@@ -88,6 +122,7 @@ const ServicosPage = () => {
       }),
       createOpticianSchema(),
       ...services.map((s) => createServiceSchema(s.title, s.description)),
+      createFAQSchema(faqs),
       createBreadcrumbSchema([
         { name: 'Início', url: SITE_URL },
         { name: 'Serviços', url },
@@ -98,9 +133,9 @@ const ServicosPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Serviços — Ótica Gouveia Curitiba | Lentes, Armações e Visioffice 3"
-        description="Conheça os serviços da Ótica Gouveia Curitiba: medição Visioffice 3, lentes premium, armações de grife, manutenção, ajustes e conserto de óculos."
-        keywords="serviços ótica curitiba, visioffice 3 curitiba, lentes progressivas curitiba, conserto óculos curitiba, manutenção óculos"
+        title="Serviços de Ótica em Curitiba | Visioffice 3, Lentes e Conserto de Óculos — Ótica Gouveia"
+        description="Ótica em Curitiba: medição Visioffice 3, lentes multifocais e antirreflexo, armações, conserto e ajuste de óculos no Umbará, na Ótica Gouveia."
+        keywords="ótica em curitiba, serviços ótica curitiba, visioffice 3 curitiba, lentes progressivas curitiba, conserto óculos curitiba, manutenção óculos"
         canonicalUrl="/servicos"
         structuredData={structuredData}
       />
@@ -111,9 +146,9 @@ const ServicosPage = () => {
       <PageHero
         BadgeIcon={Zap}
         badgeText="O que oferecemos"
-        title="Serviços"
-        highlight="Especializados"
-        description="Da medição precisa com Visioffice 3 até o atendimento personalizado — tudo o que você precisa para enxergar melhor, no mesmo lugar."
+        title="Serviços de ótica"
+        highlight="em Curitiba"
+        description="Da medição precisa com Visioffice 3 até o atendimento personalizado — tudo o que você precisa para enxergar melhor, no mesmo lugar, no Umbará em Curitiba."
       >
         <a
           href={WHATSAPP_URL}
@@ -167,6 +202,39 @@ const ServicosPage = () => {
 
       {/* Visioffice */}
       <VisiofficeSection />
+
+      {/* Perguntas Frequentes */}
+      <section className="py-20 px-4 bg-white">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl font-black text-center text-foreground mb-3">Perguntas frequentes sobre nossos serviços</h2>
+          <p className="text-center text-muted-foreground mb-12">Tire suas dúvidas sobre medição, lentes, conserto e retirada na Ótica Gouveia, no Umbará em Curitiba.</p>
+          <div className="space-y-6">
+            {faqs.map((f, i) => (
+              <div key={i} className="bg-white rounded-2xl border border-border/50 p-6">
+                <h3 className="text-lg font-bold text-foreground mb-2">{f.question}</h3>
+                <p className="text-muted-foreground text-[15px] leading-relaxed">{f.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Veja também */}
+      <section className="py-16 px-4 bg-gray-50">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-2xl font-black text-center text-foreground mb-8">Atendimento em Curitiba e região</h2>
+          <div className="flex flex-wrap justify-center gap-3">
+            <Link to="/otica-barata-curitiba" className="px-5 py-3 rounded-full font-bold text-sm bg-white border border-border/50 hover:shadow-md transition-all">Ótica barata em Curitiba</Link>
+            <Link to="/conserto-oculos-sitio-cercado" className="px-5 py-3 rounded-full font-bold text-sm bg-white border border-border/50 hover:shadow-md transition-all">Conserto de óculos no Sítio Cercado</Link>
+            <Link to="/entregas-sitio-cercado-curitiba" className="px-5 py-3 rounded-full font-bold text-sm bg-white border border-border/50 hover:shadow-md transition-all">Entregas no Sítio Cercado</Link>
+            <Link to="/otica-umbara" className="px-5 py-3 rounded-full font-bold text-sm bg-white border border-border/50 hover:shadow-md transition-all">Ótica no Umbará</Link>
+            <Link to="/otica-pinheirinho" className="px-5 py-3 rounded-full font-bold text-sm bg-white border border-border/50 hover:shadow-md transition-all">Ótica no Pinheirinho</Link>
+            <Link to="/otica-sitio-cercado" className="px-5 py-3 rounded-full font-bold text-sm bg-white border border-border/50 hover:shadow-md transition-all">Ótica no Sítio Cercado</Link>
+            <Link to="/otica-centro" className="px-5 py-3 rounded-full font-bold text-sm bg-white border border-border/50 hover:shadow-md transition-all">Ótica no Centro</Link>
+            <Link to="/blog/oculos-ou-lentes" className="px-5 py-3 rounded-full font-bold text-sm bg-white border border-border/50 hover:shadow-md transition-all">Óculos ou lentes: qual escolher?</Link>
+          </div>
+        </div>
+      </section>
 
       {/* Como Comprar */}
       <HowToBuySection neighborhoodName="Curitiba" />
