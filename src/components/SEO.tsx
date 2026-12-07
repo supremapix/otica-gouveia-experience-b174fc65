@@ -18,7 +18,7 @@ const SEO = ({
   description,
   keywords = "",
   canonicalUrl,
-  ogImage = "https://www.gouveiacuritiba.com.br/og-image.webp",
+  ogImage = "https://www.gouveiacuritiba.com.br/og-otica-gouveia.jpg",
   ogType = "website",
   structuredData,
   robots = "index, follow",

@@ -1,3 +1,4 @@
+import SharePanel from './components/SharePanel';
 import BackToTop from './components/BackToTop';
 
 import { Toaster } from "@/components/ui/toaster";
@@ -154,6 +155,7 @@ const App = () => (
       <TooltipProvider>
         <BrowserRouter>
           <ScrollToTop />
+          <SharePanel />
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/loja-de-oculos-no-pinheirinho" element={<LojaOculosPinheirinho />} />

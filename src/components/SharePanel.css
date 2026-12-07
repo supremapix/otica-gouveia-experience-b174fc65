@@ -1,0 +1,62 @@
+.gouveia-share-float {
+  position: fixed;
+  left: 1.25rem;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 5.25rem);
+  z-index: 41;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-width: 48px;
+  min-height: 48px;
+  padding: .55rem .9rem;
+  border: 1px solid #681222;
+  border-radius: 2rem;
+  background: #94182d;
+  color: #fff;
+  font-weight: 750;
+  box-shadow: 0 6px 20px #3a14294a;
+}
+.gouveia-share-float:hover { background: #701124; }
+.gouveia-share-float svg { flex-shrink: 0; }
+.gouveia-share-float:focus-visible, .gouveia-share-dialog :focus-visible { outline: 3px solid #7e1329; outline-offset: 3px; }
+.gouveia-share-dialog {
+  position: fixed;
+  box-sizing: border-box;
+  inset: 0;
+  margin: auto;
+  width: min(31rem, calc(100% - 1.25rem));
+  max-width: none;
+  max-height: calc(100dvh - 1.25rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: clamp(.8rem, 3vw, 1.3rem);
+  border: 1px solid #e8cfd2;
+  border-radius: 1.1rem;
+  background: #fff9f5;
+  color: #32141d;
+  box-shadow: 0 18px 70px #31121c45;
+}
+.gouveia-share-dialog::backdrop { background: #26111bc2; }
+.gouveia-share-dialog h2 { margin: 0; color: #74162a; font-weight: 800; font-size: 1.28rem; text-wrap: balance; }
+.gouveia-share-head { display:flex; align-items:center; justify-content:space-between; gap:.4rem; }
+.gouveia-share-dialog p { margin: .65rem 0; line-height: 1.45; }
+.gouveia-share-dialog img { display: block; width: 100%; height: auto; border-radius: .65rem; margin: 0 0 .75rem; }
+.gouveia-share-grid { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:.42rem; margin: .55rem 0; }
+.gouveia-share-dialog a, .gouveia-share-dialog button {
+  display:flex; align-items:center; justify-content:center; gap:.35rem;
+  min-width: 44px; min-height: 44px; padding:.45rem;
+  line-height:1.2; text-align:center; font-weight:700; border-radius:.55rem;
+  border:1px solid #cda6ad; color:#74162a; background:#fff; overflow-wrap:anywhere;
+}
+.gouveia-share-dialog a:hover, .gouveia-share-dialog button:hover { background:#f4e6e5; }
+.gouveia-share-primary a, .gouveia-share-primary button { background:#94182d; color:#fff; border-color:#94182d; }
+.gouveia-share-primary a:hover, .gouveia-share-primary button:hover { background:#74162a; }
+.gouveia-share-primary svg { flex-shrink: 0; }
+.gouveia-share-dialog label { display:block; margin-top:.65rem; font-weight:700; }
+.gouveia-share-dialog input { color:#32141d; width:100%; min-height:44px; padding:.35rem; border:1px solid #cda6ad; border-radius:.35rem; }
+.gouveia-share-dialog [role=status] { font-size:.9rem; }
+@media (max-width: 600px) {
+  .gouveia-share-float { left: .75rem; width:48px; padding:0; }
+  .gouveia-share-float span { display:none; }
+}

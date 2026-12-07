@@ -37,7 +37,7 @@ const ConsertoOculosSitioCercado = () => {
         <meta property="og:title" content="Conserto de Óculos para Sítio Cercado | Ótica Gouveia" />
         <meta property="og:description" content="Avaliação de conserto para moradores do Sítio Cercado, na Ótica Gouveia, Rua Nicola Pellanda, 1286. Valor, prazo e possibilidade de reparo sob consulta." />
         <meta property="og:url" content="https://www.gouveiacuritiba.com.br/conserto-oculos-sitio-cercado" />
-        <meta property="og:image" content="https://www.gouveiacuritiba.com.br/og-image.webp" />
+        <meta property="og:image" content="https://www.gouveiacuritiba.com.br/og-otica-gouveia.jpg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       </Helmet>
 

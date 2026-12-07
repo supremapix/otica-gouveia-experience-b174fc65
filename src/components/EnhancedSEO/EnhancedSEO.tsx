@@ -9,7 +9,7 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
   canonicalUrl,
   keywords = "",
   structuredData,
-  imageUrl = "https://www.gouveiacuritiba.com.br/og-image.webp",
+  imageUrl = "https://www.gouveiacuritiba.com.br/og-otica-gouveia.jpg",
   ogType = "website",
   author = "Ótica Gouveia",
   locale = "pt_BR",

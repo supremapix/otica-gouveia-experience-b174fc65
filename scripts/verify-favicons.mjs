@@ -55,5 +55,5 @@ assert.equal((html.match(/rel="manifest"/g) || []).length, 1);
 assert.equal((html.match(/rel="apple-touch-icon"/g) || []).length, 1);
 assert.ok(html.includes('sizes="180x180"'));
 assert.ok(html.includes('name="theme-color" content="#94182d"'));
-assert.ok(html.includes('/og-image.webp'));
+assert.ok(html.includes('/og-otica-gouveia.jpg'));
 console.log(`PASS: ${root}: SVG, ICO 16/32/48, PNG 96, Apple 180, Android 192/512, maskable 512, manifest and HTML links.`);
