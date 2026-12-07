@@ -1,9 +1,9 @@
-const CACHE_NAME = 'otica-gouveia-v3';
+const CACHE_NAME = 'otica-gouveia-v4';
 const STATIC_CACHE_URLS = [
   '/',
   '/index.html',
-  '/manifest.json',
-  '/og-image.webp',
+  '/site.webmanifest',
+  '/og-otica-gouveia.jpg',
   '/favicon.ico'
 ];
 

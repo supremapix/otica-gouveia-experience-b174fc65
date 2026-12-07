@@ -40,7 +40,7 @@ const TerminalSitioCercado = () => {
         <meta property="og:title" content="Ótica perto do Terminal Sítio Cercado | Ótica Gouveia" />
         <meta property="og:description" content="Planeje sua visita à Ótica Gouveia no Umbará saindo do Terminal Sítio Cercado." />
         <meta property="og:url" content="https://www.gouveiacuritiba.com.br/otica-terminal-sitio-cercado" />
-        <meta property="og:image" content="https://www.gouveiacuritiba.com.br/og-image.webp" />
+        <meta property="og:image" content="https://www.gouveiacuritiba.com.br/og-otica-gouveia.jpg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       </Helmet>
 
