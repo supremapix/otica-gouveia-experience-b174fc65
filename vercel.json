@@ -414,7 +414,7 @@
     },
     {
       "source": "/otica-barata-curitiba",
-      "destination": "/index.html"
+      "destination": "/otica-barata-curitiba.html"
     },
     {
       "source": "/entregas-sitio-cercado-curitiba",
@@ -426,7 +426,7 @@
     },
     {
       "source": "/servicos",
-      "destination": "/index.html"
+      "destination": "/servicos.html"
     },
     {
       "source": "/produtos",
