@@ -42,8 +42,8 @@ const NeighborhoodPage = ({ data }: NeighborhoodPageProps) => {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <EnhancedSEO
-        title={`Ótica Gouveia | Visita de ${data.name} à loja no Umbará`}
-        description={`Mora em ${data.name}? Planeje sua visita à Ótica Gouveia, Rua Nicola Pellanda, 1286, Umbará. Consulte catálogo, contato e etapas para comprar óculos.`}
+        title={data.title}
+        description={data.metaDescription}
         canonicalUrl={data.slug}
         keywords={data.keywords.join(", ")}
         structuredData={structuredData}
@@ -66,6 +66,8 @@ const NeighborhoodPage = ({ data }: NeighborhoodPageProps) => {
       {/* Hero com Slides Promocionais */}
       <ModernHeroSection
         neighborhoodName={data.name}
+        heroTitle={data.type === 'cidade' ? 'Ótica em' : 'Ótica no'}
+        heroHighlight={data.name}
         isMainUnit={isMainUnit}
         address={address}
         whatsappUrl={whatsappUrl}

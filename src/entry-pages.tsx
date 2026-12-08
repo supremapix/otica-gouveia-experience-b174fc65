@@ -4,6 +4,22 @@ import { HelmetProvider, type HelmetServerState } from 'react-helmet-async';
 import type { ComponentType } from 'react';
 import ServicosPage from './pages/ServicosPage';
 import OticaBarataCuritiba from './pages/OticaBarataCuritiba';
+import OticaCentro from './pages/OticaCentro';
+import LojaOculosPinheirinho from './pages/LojaOculosPinheirinho';
+import OticaUmbara from './pages/OticaUmbara';
+import OticaSitioCercado from './pages/OticaSitioCercado';
+import OticaBatel from './pages/OticaBatel';
+import OticaAguaVerde from './pages/OticaAguaVerde';
+import OticaBoqueirao from './pages/OticaBoqueirao';
+import OticaCIC from './pages/OticaCIC';
+import OticaCajuru from './pages/OticaCajuru';
+import OticaPortao from './pages/OticaPortao';
+import OticaSantaFelicidade from './pages/OticaSantaFelicidade';
+import OticaBacacheri from './pages/OticaBacacheri';
+import OticaReboucas from './pages/OticaReboucas';
+import OticaHauer from './pages/OticaHauer';
+import OticaXaxim from './pages/OticaXaxim';
+import OticasCentroCuritiba from './pages/OticasCentroCuritiba';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -25,4 +41,68 @@ export function renderServicos() {
 
 export function renderBarata() {
   return renderPage(OticaBarataCuritiba, '/otica-barata-curitiba');
+}
+
+export function renderOticaCentro() {
+  return renderPage(OticaCentro, '/otica-centro');
+}
+
+export function renderLojaOculosPinheirinho() {
+  return renderPage(LojaOculosPinheirinho, '/loja-de-oculos-no-pinheirinho');
+}
+
+export function renderOticaUmbara() {
+  return renderPage(OticaUmbara, '/otica-umbara');
+}
+
+export function renderOticaSitioCercado() {
+  return renderPage(OticaSitioCercado, '/otica-sitio-cercado');
+}
+
+export function renderOticaBatel() {
+  return renderPage(OticaBatel, '/otica-batel');
+}
+
+export function renderOticaAguaVerde() {
+  return renderPage(OticaAguaVerde, '/otica-agua-verde');
+}
+
+export function renderOticaBoqueirao() {
+  return renderPage(OticaBoqueirao, '/otica-boqueirao');
+}
+
+export function renderOticaCIC() {
+  return renderPage(OticaCIC, '/otica-cic');
+}
+
+export function renderOticaCajuru() {
+  return renderPage(OticaCajuru, '/otica-cajuru');
+}
+
+export function renderOticaPortao() {
+  return renderPage(OticaPortao, '/otica-portao');
+}
+
+export function renderOticaSantaFelicidade() {
+  return renderPage(OticaSantaFelicidade, '/otica-santa-felicidade');
+}
+
+export function renderOticaBacacheri() {
+  return renderPage(OticaBacacheri, '/otica-bacacheri');
+}
+
+export function renderOticaReboucas() {
+  return renderPage(OticaReboucas, '/otica-reboucas');
+}
+
+export function renderOticaHauer() {
+  return renderPage(OticaHauer, '/otica-hauer');
+}
+
+export function renderOticaXaxim() {
+  return renderPage(OticaXaxim, '/otica-xaxim');
+}
+
+export function renderOticasCentroCuritiba() {
+  return renderPage(OticasCentroCuritiba, '/oticas-no-centro-de-curitiba');
 }

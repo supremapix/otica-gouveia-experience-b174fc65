@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { renderServicos, renderBarata } from '../.prerender-pages/entry-pages.js';
+import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba } from '../.prerender-pages/entry-pages.js';
 
 function writePage(renderFn, outFile) {
   const { body, head } = renderFn();
@@ -17,3 +17,19 @@ function writePage(renderFn, outFile) {
 
 writePage(renderServicos, 'dist/servicos.html');
 writePage(renderBarata, 'dist/otica-barata-curitiba.html');
+writePage(renderOticaCentro, 'dist/otica-centro.html');
+writePage(renderLojaOculosPinheirinho, 'dist/loja-de-oculos-no-pinheirinho.html');
+writePage(renderOticaUmbara, 'dist/otica-umbara.html');
+writePage(renderOticaSitioCercado, 'dist/otica-sitio-cercado.html');
+writePage(renderOticaBatel, 'dist/otica-batel.html');
+writePage(renderOticaAguaVerde, 'dist/otica-agua-verde.html');
+writePage(renderOticaBoqueirao, 'dist/otica-boqueirao.html');
+writePage(renderOticaCIC, 'dist/otica-cic.html');
+writePage(renderOticaCajuru, 'dist/otica-cajuru.html');
+writePage(renderOticaPortao, 'dist/otica-portao.html');
+writePage(renderOticaSantaFelicidade, 'dist/otica-santa-felicidade.html');
+writePage(renderOticaBacacheri, 'dist/otica-bacacheri.html');
+writePage(renderOticaReboucas, 'dist/otica-reboucas.html');
+writePage(renderOticaHauer, 'dist/otica-hauer.html');
+writePage(renderOticaXaxim, 'dist/otica-xaxim.html');
+writePage(renderOticasCentroCuritiba, 'dist/oticas-no-centro-de-curitiba.html');

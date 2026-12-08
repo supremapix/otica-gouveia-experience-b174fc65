@@ -6,7 +6,7 @@
     },
     {
       "source": "/loja-de-oculos-no-pinheirinho",
-      "destination": "/index.html"
+      "destination": "/loja-de-oculos-no-pinheirinho.html"
     },
     {
       "source": "/loja-de-oculos-no-pinheirinho/15565",
@@ -18,43 +18,43 @@
     },
     {
       "source": "/otica-pinheirinho",
-      "destination": "/index.html"
+      "destination": "/loja-de-oculos-no-pinheirinho.html"
     },
     {
       "source": "/otica-sitio-cercado",
-      "destination": "/index.html"
+      "destination": "/otica-sitio-cercado.html"
     },
     {
       "source": "/otica-umbara",
-      "destination": "/index.html"
+      "destination": "/otica-umbara.html"
     },
     {
       "source": "/otica-cic",
-      "destination": "/index.html"
+      "destination": "/otica-cic.html"
     },
     {
       "source": "/otica-cajuru",
-      "destination": "/index.html"
+      "destination": "/otica-cajuru.html"
     },
     {
       "source": "/otica-boqueirao",
-      "destination": "/index.html"
+      "destination": "/otica-boqueirao.html"
     },
     {
       "source": "/otica-hauer",
-      "destination": "/index.html"
+      "destination": "/otica-hauer.html"
     },
     {
       "source": "/otica-centro",
-      "destination": "/index.html"
+      "destination": "/otica-centro.html"
     },
     {
       "source": "/otica-batel",
-      "destination": "/index.html"
+      "destination": "/otica-batel.html"
     },
     {
       "source": "/otica-agua-verde",
-      "destination": "/index.html"
+      "destination": "/otica-agua-verde.html"
     },
     {
       "source": "/otica-bigorrilho",
@@ -62,19 +62,19 @@
     },
     {
       "source": "/otica-portao",
-      "destination": "/index.html"
+      "destination": "/otica-portao.html"
     },
     {
       "source": "/otica-xaxim",
-      "destination": "/index.html"
+      "destination": "/otica-xaxim.html"
     },
     {
       "source": "/otica-santa-felicidade",
-      "destination": "/index.html"
+      "destination": "/otica-santa-felicidade.html"
     },
     {
       "source": "/otica-bacacheri",
-      "destination": "/index.html"
+      "destination": "/otica-bacacheri.html"
     },
     {
       "source": "/otica-araucaria",
@@ -98,7 +98,7 @@
     },
     {
       "source": "/otica-reboucas",
-      "destination": "/index.html"
+      "destination": "/otica-reboucas.html"
     },
     {
       "source": "/otica-neo-ville",
@@ -410,7 +410,7 @@
     },
     {
       "source": "/oticas-no-centro-de-curitiba",
-      "destination": "/index.html"
+      "destination": "/oticas-no-centro-de-curitiba.html"
     },
     {
       "source": "/otica-barata-curitiba",
