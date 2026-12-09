@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba } from '../.prerender-pages/entry-pages.js';
+import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba, renderBlogOculosOuLentes } from '../.prerender-pages/entry-pages.js';
 
 function writePage(renderFn, outFile) {
   const { body, head } = renderFn();
@@ -11,6 +11,7 @@ function writePage(renderFn, outFile) {
   html = html
     .replace('</head>', head + '</head>')
     .replace('<div id="root"></div>', '<div id="root">' + body + '</div>');
+  fs.mkdirSync(outFile.slice(0, outFile.lastIndexOf('/')), { recursive: true });
   fs.writeFileSync(outFile, html);
   console.log('Prerendered', outFile);
 }
@@ -33,3 +34,4 @@ writePage(renderOticaReboucas, 'dist/otica-reboucas.html');
 writePage(renderOticaHauer, 'dist/otica-hauer.html');
 writePage(renderOticaXaxim, 'dist/otica-xaxim.html');
 writePage(renderOticasCentroCuritiba, 'dist/oticas-no-centro-de-curitiba.html');
+writePage(renderBlogOculosOuLentes, 'dist/blog/oculos-ou-lentes.html');

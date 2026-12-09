@@ -20,6 +20,7 @@ import OticaReboucas from './pages/OticaReboucas';
 import OticaHauer from './pages/OticaHauer';
 import OticaXaxim from './pages/OticaXaxim';
 import OticasCentroCuritiba from './pages/OticasCentroCuritiba';
+import BlogOculosOuLentes from './pages/BlogOculosOuLentes';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -105,4 +106,8 @@ export function renderOticaXaxim() {
 
 export function renderOticasCentroCuritiba() {
   return renderPage(OticasCentroCuritiba, '/oticas-no-centro-de-curitiba');
+}
+
+export function renderBlogOculosOuLentes() {
+  return renderPage(BlogOculosOuLentes, '/blog/oculos-ou-lentes');
 }

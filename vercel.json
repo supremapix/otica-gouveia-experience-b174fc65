@@ -446,7 +446,7 @@
     },
     {
       "source": "/blog/oculos-ou-lentes",
-      "destination": "/index.html"
+      "destination": "/blog/oculos-ou-lentes.html"
     }
   ],
   "headers": [
