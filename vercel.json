@@ -78,23 +78,23 @@
     },
     {
       "source": "/otica-araucaria",
-      "destination": "/index.html"
+      "destination": "/otica-araucaria.html"
     },
     {
       "source": "/otica-colombo",
-      "destination": "/index.html"
+      "destination": "/otica-colombo.html"
     },
     {
       "source": "/otica-pinhais",
-      "destination": "/index.html"
+      "destination": "/otica-pinhais.html"
     },
     {
       "source": "/otica-sao-jose-dos-pinhais",
-      "destination": "/index.html"
+      "destination": "/otica-sao-jose-dos-pinhais.html"
     },
     {
       "source": "/otica-fazenda-rio-grande",
-      "destination": "/index.html"
+      "destination": "/otica-fazenda-rio-grande.html"
     },
     {
       "source": "/otica-reboucas",

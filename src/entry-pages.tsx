@@ -21,6 +21,12 @@ import OticaHauer from './pages/OticaHauer';
 import OticaXaxim from './pages/OticaXaxim';
 import OticasCentroCuritiba from './pages/OticasCentroCuritiba';
 import BlogOculosOuLentes from './pages/BlogOculosOuLentes';
+import Index from './pages/Index';
+import OticaAraucaria from './pages/OticaAraucaria';
+import OticaColombo from './pages/OticaColombo';
+import OticaPinhais from './pages/OticaPinhais';
+import OticaSaoJoseDosPinhais from './pages/OticaSaoJoseDosPinhais';
+import OticaFazendaRioGrande from './pages/OticaFazendaRioGrande';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -110,4 +116,28 @@ export function renderOticasCentroCuritiba() {
 
 export function renderBlogOculosOuLentes() {
   return renderPage(BlogOculosOuLentes, '/blog/oculos-ou-lentes');
+}
+
+export function renderHome() {
+  return renderPage(Index, '/');
+}
+
+export function renderOticaAraucaria() {
+  return renderPage(OticaAraucaria, '/otica-araucaria');
+}
+
+export function renderOticaColombo() {
+  return renderPage(OticaColombo, '/otica-colombo');
+}
+
+export function renderOticaPinhais() {
+  return renderPage(OticaPinhais, '/otica-pinhais');
+}
+
+export function renderOticaSaoJoseDosPinhais() {
+  return renderPage(OticaSaoJoseDosPinhais, '/otica-sao-jose-dos-pinhais');
+}
+
+export function renderOticaFazendaRioGrande() {
+  return renderPage(OticaFazendaRioGrande, '/otica-fazenda-rio-grande');
 }

@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba, renderBlogOculosOuLentes } from '../.prerender-pages/entry-pages.js';
+import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba, renderBlogOculosOuLentes, renderHome, renderOticaAraucaria, renderOticaColombo, renderOticaPinhais, renderOticaSaoJoseDosPinhais, renderOticaFazendaRioGrande } from '../.prerender-pages/entry-pages.js';
 
 function writePage(renderFn, outFile) {
   const { body, head } = renderFn();
@@ -35,3 +35,12 @@ writePage(renderOticaHauer, 'dist/otica-hauer.html');
 writePage(renderOticaXaxim, 'dist/otica-xaxim.html');
 writePage(renderOticasCentroCuritiba, 'dist/oticas-no-centro-de-curitiba.html');
 writePage(renderBlogOculosOuLentes, 'dist/blog/oculos-ou-lentes.html');
+
+writePage(renderOticaAraucaria, 'dist/otica-araucaria.html');
+writePage(renderOticaColombo, 'dist/otica-colombo.html');
+writePage(renderOticaPinhais, 'dist/otica-pinhais.html');
+writePage(renderOticaSaoJoseDosPinhais, 'dist/otica-sao-jose-dos-pinhais.html');
+writePage(renderOticaFazendaRioGrande, 'dist/otica-fazenda-rio-grande.html');
+// Home por último: writePage lê dist/index.html como template a cada chamada,
+// então a home prerenderizada sobrescreve o shell SPA só depois das demais.
+writePage(renderHome, 'dist/index.html');

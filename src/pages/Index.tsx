@@ -109,7 +109,7 @@ const Index = () => {
     <div className="min-h-screen bg-background overflow-x-hidden">
       <SEO 
          title="Ótica em Curitiba | Ótica Gouveia — Óculos de Grau, Sol e Lentes"
-         description="Ótica em Curitiba na Rua Nicola Pellanda, 1286, no Pinheirinho: óculos de grau, óculos de sol e lentes de contato. Atendemos Umbará, Sítio Cercado, Xaxim e região."
+         description="Ótica em Curitiba na Rua Nicola Pellanda, 1286, no Umbará: óculos de grau, óculos de sol e lentes de contato. Atendemos o Pinheirinho, o Sítio Cercado, o Xaxim e região."
          keywords="ótica em curitiba, ótica gouveia, ótica umbará, ótica pinheirinho, óculos grau curitiba, óculos sol curitiba, lentes contato curitiba"
          canonicalUrl="/"
         structuredData={combinedSchema}
@@ -173,6 +173,45 @@ const Index = () => {
       </ErrorBoundary>
       
       <details className="gv-archive"><summary>Veja também as imagens de apresentação da Gouveia</summary><DesktopHeroSlider /><div className="gouveia-hero-mobile"><HeroSlider /></div><MarqueeBar /></details>
+
+      <section aria-labelledby="outras-pesquisas" className="py-16 md:py-20">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 id="outras-pesquisas" className="text-2xl md:text-3xl font-bold text-foreground mb-3">Outras pessoas pesquisaram</h2>
+          <p className="text-muted-foreground mb-8 max-w-3xl">
+            A Ótica Gouveia fica na Rua Nicola Pellanda, 1286, no Umbará, em Curitiba, e atende
+            óculos de grau, óculos de sol, lentes de contato, conserto e ajuste de óculos e entregas
+            na região. Veja as páginas mais procuradas por quem busca uma ótica em Curitiba e na
+            Região Metropolitana:
+          </p>
+          <nav aria-label="Páginas mais pesquisadas" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {[
+              ['/otica-barata-curitiba', 'Ótica barata em Curitiba'],
+              ['/conserto-oculos-sitio-cercado', 'Conserto de óculos no Sítio Cercado'],
+              ['/servicos', 'Serviços: Visioffice 3, lentes e ajustes'],
+              ['/loja-de-oculos-no-pinheirinho', 'Loja de óculos no Pinheirinho'],
+              ['/oticas-no-centro-de-curitiba', 'Óticas no Centro de Curitiba'],
+              ['/entregas-sitio-cercado-curitiba', 'Entregas no Sítio Cercado e região'],
+              ['/blog/oculos-ou-lentes', 'Óculos ou lentes de contato: o que considerar'],
+              ['/faq', 'Perguntas frequentes'],
+              ['/otica-sao-jose-dos-pinhais', 'Ótica em São José dos Pinhais'],
+              ['/otica-colombo', 'Ótica em Colombo'],
+              ['/otica-pinhais', 'Ótica em Pinhais'],
+              ['/otica-araucaria', 'Ótica em Araucária'],
+              ['/otica-fazenda-rio-grande', 'Ótica em Fazenda Rio Grande'],
+              ['/otica-umbara', 'Ótica no Umbará'],
+              ['/mapa-do-site', 'Mapa do site'],
+            ].map(([href, label]) => (
+              <a
+                key={href}
+                href={href}
+                className="block rounded-xl border border-border bg-card px-4 py-3 font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+        </div>
+      </section>
       </main>
       <Footer />
       
