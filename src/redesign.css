@@ -43,3 +43,6 @@ main h1,main h2,main h3 {overflow-wrap:break-word;text-wrap:balance}
  .gv-nav .gv-menu-toggle {padding:0 .25rem;white-space:nowrap}
  .gv-footer-grid nav a {display:flex}
 }
+
+/* Rodapé: links das colunas em bloco (evita links colados no desktop) */
+.gv-footer-grid nav a{display:flex}
