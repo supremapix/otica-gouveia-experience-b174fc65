@@ -418,11 +418,11 @@
     },
     {
       "source": "/entregas-sitio-cercado-curitiba",
-      "destination": "/index.html"
+      "destination": "/entregas-sitio-cercado-curitiba.html"
     },
     {
       "source": "/sobre",
-      "destination": "/index.html"
+      "destination": "/sobre.html"
     },
     {
       "source": "/servicos",
@@ -430,19 +430,19 @@
     },
     {
       "source": "/produtos",
-      "destination": "/index.html"
+      "destination": "/produtos.html"
     },
     {
       "source": "/contato",
-      "destination": "/index.html"
+      "destination": "/contato.html"
     },
     {
       "source": "/faq",
-      "destination": "/index.html"
+      "destination": "/faq.html"
     },
     {
       "source": "/mapa-do-site",
-      "destination": "/index.html"
+      "destination": "/mapa-do-site.html"
     },
     {
       "source": "/blog/oculos-ou-lentes",

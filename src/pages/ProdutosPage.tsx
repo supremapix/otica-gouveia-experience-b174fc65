@@ -93,8 +93,8 @@ const ProdutosPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Produtos — Ótica Gouveia Curitiba | Ray-Ban, Oakley, Ana Hickmann"
-        description="Catálogo completo de armações e lentes da Ótica Gouveia Curitiba. Ray-Ban, Ana Hickmann, Victor Hugo, lentes Varilux e muito mais. Consulte-nos!"
+        title="Óculos e Armações em Curitiba | Produtos — Ótica Gouveia"
+        description="Ótica em Curitiba: catálogo de armações, óculos de sol e lentes da Ótica Gouveia — Ray-Ban, Ana Hickmann, Victor Hugo e lentes Varilux. Consulte disponibilidade pelo WhatsApp (41) 99161-0663."
         keywords="óculos ray-ban curitiba, armações ótica curitiba, lentes varilux curitiba, óculos de grau curitiba, catálogo ótica gouveia"
         canonicalUrl="/produtos"
         structuredData={structuredData}
@@ -106,8 +106,8 @@ const ProdutosPage = () => {
       <PageHero
         BadgeIcon={Glasses}
         badgeText="Catálogo"
-        title="Nossas"
-        highlight="Coleções"
+        title="Óculos e armações"
+        highlight="em Curitiba"
         description="Armações, óculos de sol e lentes do nosso catálogo. Consulte disponibilidade e valores antes de visitar."
       />
 

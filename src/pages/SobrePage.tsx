@@ -54,8 +54,8 @@ const SobrePage = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Sobre a Ótica Gouveia — Nossa História e Valores | Curitiba"
-        description="Conheça a história da Ótica Gouveia Curitiba. Mais de 15 anos de tradição, tecnologia Visioffice 3 e atendimento especializado no Pinheirinho e região."
+        title="Sobre a Ótica Gouveia | Ótica em Curitiba — História e Valores"
+        description="Ótica em Curitiba: conheça a história da Ótica Gouveia, na Rua Nicola Pellanda, 1286, no Umbará. Mais de 15 anos de tradição e tecnologia de medição Visioffice 3."
         keywords="sobre ótica gouveia, história ótica gouveia, equipe ótica curitiba, valores ótica gouveia"
         canonicalUrl="/sobre"
         structuredData={structuredData}

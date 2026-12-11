@@ -27,6 +27,12 @@ import OticaColombo from './pages/OticaColombo';
 import OticaPinhais from './pages/OticaPinhais';
 import OticaSaoJoseDosPinhais from './pages/OticaSaoJoseDosPinhais';
 import OticaFazendaRioGrande from './pages/OticaFazendaRioGrande';
+import FAQPage from './pages/FAQPage';
+import ContatoPage from './pages/ContatoPage';
+import EntregasSitioCercado from './pages/EntregasSitioCercado';
+import ProdutosPage from './pages/ProdutosPage';
+import SobrePage from './pages/SobrePage';
+import MapaDoSite from './pages/MapaDoSite';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -140,4 +146,28 @@ export function renderOticaSaoJoseDosPinhais() {
 
 export function renderOticaFazendaRioGrande() {
   return renderPage(OticaFazendaRioGrande, '/otica-fazenda-rio-grande');
+}
+
+export function renderFaq() {
+  return renderPage(FAQPage, '/faq');
+}
+
+export function renderContato() {
+  return renderPage(ContatoPage, '/contato');
+}
+
+export function renderEntregasSitioCercado() {
+  return renderPage(EntregasSitioCercado, '/entregas-sitio-cercado-curitiba');
+}
+
+export function renderProdutos() {
+  return renderPage(ProdutosPage, '/produtos');
+}
+
+export function renderSobre() {
+  return renderPage(SobrePage, '/sobre');
+}
+
+export function renderMapaDoSite() {
+  return renderPage(MapaDoSite, '/mapa-do-site');
 }

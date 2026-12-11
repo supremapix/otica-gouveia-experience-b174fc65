@@ -48,7 +48,7 @@ const EntregasSitioCercado = () => {
   return (
     <>
       <Helmet>
-        <title>Entrega de Óculos no Sítio Cercado Curitiba | Ótica Gouveia</title>
+        <title>Entrega de Óculos no Sítio Cercado, em Curitiba | Ótica Gouveia</title>
         <meta name="description" content="Ótica Gouveia: loja no Umbará com entrega via motoboy no Sítio Cercado, Curitiba (PR). Compras acima de R$ 250 com entrega inclusa. Óculos de grau, sol e lentes de contato." />
         <meta name="keywords" content="entrega óculos sítio cercado, ótica entrega em casa sítio cercado, óculos a domicílio sítio cercado curitiba, ótica delivery curitiba, motoboy óculos curitiba" />
         <link rel="canonical" href="https://www.gouveiacuritiba.com.br/entregas-sitio-cercado-curitiba" />

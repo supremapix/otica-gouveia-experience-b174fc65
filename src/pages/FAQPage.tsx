@@ -139,8 +139,8 @@ const FAQPage = () => {
   return (
     <div className="min-h-screen bg-white overflow-x-hidden">
       <SEO
-        title="FAQ Ótica Gouveia - Dúvidas sobre Óculos | Curitiba"
-        description="Perguntas frequentes sobre óculos de grau, exame de vista, lentes de contato e óculos de sol. Atendimento da Ótica Gouveia em Curitiba."
+        title="Perguntas Frequentes | Ótica em Curitiba — Ótica Gouveia"
+        description="Ótica em Curitiba: perguntas frequentes sobre óculos de grau, receita do oftalmologista, lentes de contato, óculos de sol, conserto e ajuste na Ótica Gouveia, Rua Nicola Pellanda, 1286, no Umbará."
         keywords="ótica em curitiba, ótica pinheirinho curitiba, ótica umbará curitiba, exame de vista curitiba, óculos com grau curitiba, lentes de contato curitiba, óculos de sol com grau curitiba, ótica para idosos curitiba, óculos para presbiopia curitiba, lentes progressivas curitiba"
         canonicalUrl="/faq"
         structuredData={combinedSchema}

@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba, renderBlogOculosOuLentes, renderHome, renderOticaAraucaria, renderOticaColombo, renderOticaPinhais, renderOticaSaoJoseDosPinhais, renderOticaFazendaRioGrande } from '../.prerender-pages/entry-pages.js';
+import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba, renderBlogOculosOuLentes, renderHome, renderOticaAraucaria, renderOticaColombo, renderOticaPinhais, renderOticaSaoJoseDosPinhais, renderOticaFazendaRioGrande, renderFaq, renderContato, renderEntregasSitioCercado, renderProdutos, renderSobre, renderMapaDoSite } from '../.prerender-pages/entry-pages.js';
 
 function writePage(renderFn, outFile) {
   const { body, head } = renderFn();
@@ -41,6 +41,12 @@ writePage(renderOticaColombo, 'dist/otica-colombo.html');
 writePage(renderOticaPinhais, 'dist/otica-pinhais.html');
 writePage(renderOticaSaoJoseDosPinhais, 'dist/otica-sao-jose-dos-pinhais.html');
 writePage(renderOticaFazendaRioGrande, 'dist/otica-fazenda-rio-grande.html');
+writePage(renderFaq, 'dist/faq.html');
+writePage(renderContato, 'dist/contato.html');
+writePage(renderEntregasSitioCercado, 'dist/entregas-sitio-cercado-curitiba.html');
+writePage(renderProdutos, 'dist/produtos.html');
+writePage(renderSobre, 'dist/sobre.html');
+writePage(renderMapaDoSite, 'dist/mapa-do-site.html');
 // Home por último: writePage lê dist/index.html como template a cada chamada,
 // então a home prerenderizada sobrescreve o shell SPA só depois das demais.
 writePage(renderHome, 'dist/index.html');
