@@ -68,7 +68,7 @@ const Index = () => {
     "@graph": [
       createOrganizationSchema(),
       createWebsiteSchema(),
-      createLocalBusinessSchema("Umbará")
+      createLocalBusinessSchema("Pinheirinho")
     ]
   };
 
@@ -109,7 +109,7 @@ const Index = () => {
     <div className="min-h-screen bg-background overflow-x-hidden">
       <SEO 
          title="Ótica em Curitiba | Ótica Gouveia — Óculos de Grau, Sol e Lentes"
-         description="Ótica em Curitiba na Rua Nicola Pellanda, 1286, no Umbará: óculos de grau, óculos de sol e lentes de contato. Atendemos o Pinheirinho, o Sítio Cercado, o Xaxim e região."
+         description="Ótica em Curitiba na Rua Nicola Pellanda, 1286, no Pinheirinho: óculos de grau, óculos de sol e lentes de contato. Atendemos o Pinheirinho, o Sítio Cercado, o Xaxim e região."
          keywords="ótica em curitiba, ótica gouveia, ótica umbará, ótica pinheirinho, óculos grau curitiba, óculos sol curitiba, lentes contato curitiba"
          canonicalUrl="/"
         structuredData={combinedSchema}
@@ -147,7 +147,7 @@ const Index = () => {
 
 
       
-      <VisitGuide />
+      <VisitGuide eyebrow="LOJA NA RUA NICOLA PELLANDA" />
       <InfiniteNeighborhoodSlider />
       
       <ErrorBoundary componentName="Testimonials" fallback={<div className="p-4">Error</div>}>
@@ -178,7 +178,7 @@ const Index = () => {
         <div className="max-w-6xl mx-auto px-4">
           <h2 id="outras-pesquisas" className="text-2xl md:text-3xl font-bold text-foreground mb-3">Outras pessoas pesquisaram</h2>
           <p className="text-muted-foreground mb-8 max-w-3xl">
-            A Ótica Gouveia fica na Rua Nicola Pellanda, 1286, no Umbará, em Curitiba, e atende
+            A Ótica Gouveia fica na Rua Nicola Pellanda, 1286, no Pinheirinho, em Curitiba, e atende
             óculos de grau, óculos de sol, lentes de contato, conserto e ajuste de óculos e entregas
             na região. Veja as páginas mais procuradas por quem busca uma ótica em Curitiba e na
             Região Metropolitana:
