@@ -23,11 +23,11 @@ const localVisitTipHeadings: Record<string, string> = {
   "Tatuquara": "Combine como buscar ou receber os óculos",
   "Campo Comprido": "Explique em que tarefas usa seus óculos"
 };
-export default function VisitGuide({ name, city = false }: { name?: string; city?: boolean }) {
+export default function VisitGuide({ name, city = false, eyebrow }: { name?: string; city?: boolean; eyebrow?: string }) {
   const origin = name ? `${name}, ${city ? 'PR' : 'Curitiba, PR'}` : '';
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent('Ótica Gouveia, Rua Nicola Pellanda, 1286, Curitiba, PR')}${origin ? `&origin=${encodeURIComponent(origin)}` : ''}`;
   return <section className="visit-guide" aria-labelledby="visit-title">
-    <div className="visit-heading"><span>{name === "Sítio Cercado" || name === "Xaxim" ? "LOJA NA RUA NICOLA PELLANDA" : "UMA LOJA NO UMBARÁ"}</span>
+    <div className="visit-heading"><span>{eyebrow ?? (name === "Sítio Cercado" || name === "Xaxim" ? "LOJA NA RUA NICOLA PELLANDA" : "UMA LOJA NO UMBARÁ")}</span>
       <h2 id="visit-title">{name ? `Sua visita saindo de ${name}` : 'Perto da sua rotina, no sul de Curitiba'}</h2>
       <p>Rua Nicola Pellanda, 1286 — Pinheirinho, Curitiba. As páginas de bairros e cidades orientam quem vem até este endereço; não representam filiais.</p>
     </div>

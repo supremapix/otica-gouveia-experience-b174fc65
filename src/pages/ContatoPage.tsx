@@ -66,7 +66,7 @@ const ContatoPage = () => {
     <div className="min-h-screen bg-background">
       <SEO
          title="Contato | Ótica em Curitiba — Ótica Gouveia, WhatsApp e Endereço"
-         description="Ótica em Curitiba: entre em contato com a Ótica Gouveia no Umbará. WhatsApp (41) 99161-0663, telefone (41) 3114-0663. Rua Nicola Pellanda, 1286. Seg–Sex 9h–18h, Sáb 9h–13h."
+         description="Ótica em Curitiba: entre em contato com a Ótica Gouveia no Pinheirinho. WhatsApp (41) 99161-0663, telefone (41) 3114-0663. Rua Nicola Pellanda, 1286. Seg–Sex 9h–18h, Sáb 9h–13h."
          keywords="contato ótica gouveia, telefone ótica gouveia, whatsapp ótica gouveia, endereço ótica umbará curitiba"
         canonicalUrl="/contato"
         structuredData={structuredData}

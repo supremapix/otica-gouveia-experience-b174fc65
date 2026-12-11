@@ -140,7 +140,7 @@ const FAQPage = () => {
     <div className="min-h-screen bg-white overflow-x-hidden">
       <SEO
         title="Perguntas Frequentes | Ótica em Curitiba — Ótica Gouveia"
-        description="Ótica em Curitiba: perguntas frequentes sobre óculos de grau, receita do oftalmologista, lentes de contato, óculos de sol, conserto e ajuste na Ótica Gouveia, Rua Nicola Pellanda, 1286, no Umbará."
+        description="Ótica em Curitiba: perguntas frequentes sobre óculos de grau, receita do oftalmologista, lentes de contato, óculos de sol, conserto e ajuste na Ótica Gouveia, Rua Nicola Pellanda, 1286, no Pinheirinho."
         keywords="ótica em curitiba, ótica pinheirinho curitiba, ótica umbará curitiba, exame de vista curitiba, óculos com grau curitiba, lentes de contato curitiba, óculos de sol com grau curitiba, ótica para idosos curitiba, óculos para presbiopia curitiba, lentes progressivas curitiba"
         canonicalUrl="/faq"
         structuredData={combinedSchema}
@@ -203,7 +203,8 @@ const FAQPage = () => {
             <Search className="absolute left-5 top-1/2 -translate-y-1/2 w-6 h-6 text-gray-400" />
             <input
               ref={searchInputRef}
-              type="text"
+              type="search"
+              aria-label="Buscar nas perguntas frequentes"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder="Digite aqui sua dúvida..."
@@ -212,8 +213,10 @@ const FAQPage = () => {
             />
             {searchTerm && (
               <button
-                onClick={() => setSearchTerm('')}
-                className="absolute right-5 top-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center rounded-full bg-gray-200 hover:bg-gray-300"
+                onClick={() => { setSearchTerm(''); searchInputRef.current?.focus(); }}
+                type="button"
+                aria-label="Limpar busca"
+                className="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 flex items-center justify-center rounded-full bg-gray-200 hover:bg-gray-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 <X className="w-4 h-4" />
               </button>
