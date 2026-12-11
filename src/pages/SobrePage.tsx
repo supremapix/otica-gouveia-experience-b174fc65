@@ -75,10 +75,10 @@ const SobrePage = () => {
       {/* Stats */}
       <section className="py-12 bg-white border-b border-border">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8 text-center">
             {stats.map((s, i) => (
               <div key={i}>
-                <div className="text-4xl font-black mb-1" style={{ color: 'hsl(0,75%,42%)' }}>{s.value}</div>
+                <div className="text-2xl sm:text-4xl leading-tight break-words font-black mb-1" style={{ color: 'hsl(0,75%,42%)' }}>{s.value}</div>
                 <div className="text-muted-foreground text-sm font-medium">{s.label}</div>
               </div>
             ))}
