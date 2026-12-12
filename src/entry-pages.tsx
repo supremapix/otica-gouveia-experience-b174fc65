@@ -33,6 +33,12 @@ import EntregasSitioCercado from './pages/EntregasSitioCercado';
 import ProdutosPage from './pages/ProdutosPage';
 import SobrePage from './pages/SobrePage';
 import MapaDoSite from './pages/MapaDoSite';
+import OticaCapaoRaso from './pages/OticaCapaoRaso';
+import OticaNovoMundo from './pages/OticaNovoMundo';
+import OticaTatuquara from './pages/OticaTatuquara';
+import OticaCampoComprido from './pages/OticaCampoComprido';
+import OticaUberaba from './pages/OticaUberaba';
+import OticaGanchinho from './pages/OticaGanchinho';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -170,4 +176,28 @@ export function renderSobre() {
 
 export function renderMapaDoSite() {
   return renderPage(MapaDoSite, '/mapa-do-site');
+}
+
+export function renderOticaCapaoRaso() {
+  return renderPage(OticaCapaoRaso, '/otica-capao-raso');
+}
+
+export function renderOticaNovoMundo() {
+  return renderPage(OticaNovoMundo, '/otica-novo-mundo');
+}
+
+export function renderOticaTatuquara() {
+  return renderPage(OticaTatuquara, '/otica-tatuquara');
+}
+
+export function renderOticaCampoComprido() {
+  return renderPage(OticaCampoComprido, '/otica-campo-comprido');
+}
+
+export function renderOticaUberaba() {
+  return renderPage(OticaUberaba, '/otica-uberaba');
+}
+
+export function renderOticaGanchinho() {
+  return renderPage(OticaGanchinho, '/otica-ganchinho');
 }

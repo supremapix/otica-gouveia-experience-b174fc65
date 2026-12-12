@@ -154,7 +154,7 @@
     },
     {
       "source": "/otica-capao-raso",
-      "destination": "/index.html"
+      "destination": "/otica-capao-raso.html"
     },
     {
       "source": "/otica-jardim-das-americas",
@@ -162,7 +162,7 @@
     },
     {
       "source": "/otica-novo-mundo",
-      "destination": "/index.html"
+      "destination": "/otica-novo-mundo.html"
     },
     {
       "source": "/otica-taruma",
@@ -170,11 +170,11 @@
     },
     {
       "source": "/otica-tatuquara",
-      "destination": "/index.html"
+      "destination": "/otica-tatuquara.html"
     },
     {
       "source": "/otica-campo-comprido",
-      "destination": "/index.html"
+      "destination": "/otica-campo-comprido.html"
     },
     {
       "source": "/otica-hugo-lange",
@@ -226,7 +226,7 @@
     },
     {
       "source": "/otica-uberaba",
-      "destination": "/index.html"
+      "destination": "/otica-uberaba.html"
     },
     {
       "source": "/otica-vila-izabel",
@@ -390,7 +390,7 @@
     },
     {
       "source": "/otica-ganchinho",
-      "destination": "/index.html"
+      "destination": "/otica-ganchinho.html"
     },
     {
       "source": "/otica-fazendinha",
