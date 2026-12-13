@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba, renderBlogOculosOuLentes, renderHome, renderOticaAraucaria, renderOticaColombo, renderOticaPinhais, renderOticaSaoJoseDosPinhais, renderOticaFazendaRioGrande, renderFaq, renderContato, renderEntregasSitioCercado, renderProdutos, renderSobre, renderMapaDoSite, renderOticaCapaoRaso, renderOticaNovoMundo, renderOticaTatuquara, renderOticaCampoComprido, renderOticaUberaba, renderOticaGanchinho } from '../.prerender-pages/entry-pages.js';
+import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba, renderBlogOculosOuLentes, renderHome, renderOticaAraucaria, renderOticaColombo, renderOticaPinhais, renderOticaSaoJoseDosPinhais, renderOticaFazendaRioGrande, renderFaq, renderContato, renderEntregasSitioCercado, renderProdutos, renderSobre, renderMapaDoSite, renderOticaCapaoRaso, renderOticaNovoMundo, renderOticaTatuquara, renderOticaCampoComprido, renderOticaUberaba, renderOticaGanchinho, renderBlogConsertoOculosCuritiba } from '../.prerender-pages/entry-pages.js';
 
 function writePage(renderFn, outFile) {
   const { body, head } = renderFn();
@@ -35,6 +35,7 @@ writePage(renderOticaHauer, 'dist/otica-hauer.html');
 writePage(renderOticaXaxim, 'dist/otica-xaxim.html');
 writePage(renderOticasCentroCuritiba, 'dist/oticas-no-centro-de-curitiba.html');
 writePage(renderBlogOculosOuLentes, 'dist/blog/oculos-ou-lentes.html');
+writePage(renderBlogConsertoOculosCuritiba, 'dist/blog/conserto-de-oculos-em-curitiba.html');
 
 writePage(renderOticaAraucaria, 'dist/otica-araucaria.html');
 writePage(renderOticaColombo, 'dist/otica-colombo.html');

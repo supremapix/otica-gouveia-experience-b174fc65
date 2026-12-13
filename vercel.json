@@ -447,6 +447,10 @@
     {
       "source": "/blog/oculos-ou-lentes",
       "destination": "/blog/oculos-ou-lentes.html"
+    },
+    {
+      "source": "/blog/conserto-de-oculos-em-curitiba",
+      "destination": "/blog/conserto-de-oculos-em-curitiba.html"
     }
   ],
   "headers": [

@@ -21,6 +21,7 @@ import OticaHauer from './pages/OticaHauer';
 import OticaXaxim from './pages/OticaXaxim';
 import OticasCentroCuritiba from './pages/OticasCentroCuritiba';
 import BlogOculosOuLentes from './pages/BlogOculosOuLentes';
+import BlogConsertoOculosCuritiba from './pages/BlogConsertoOculosCuritiba';
 import Index from './pages/Index';
 import OticaAraucaria from './pages/OticaAraucaria';
 import OticaColombo from './pages/OticaColombo';
@@ -200,4 +201,8 @@ export function renderOticaUberaba() {
 
 export function renderOticaGanchinho() {
   return renderPage(OticaGanchinho, '/otica-ganchinho');
+}
+
+export function renderBlogConsertoOculosCuritiba() {
+  return renderPage(BlogConsertoOculosCuritiba, '/blog/conserto-de-oculos-em-curitiba');
 }

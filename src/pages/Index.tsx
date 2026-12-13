@@ -192,6 +192,7 @@ const Index = () => {
               ['/oticas-no-centro-de-curitiba', 'Óticas no Centro de Curitiba'],
               ['/entregas-sitio-cercado-curitiba', 'Entregas no Sítio Cercado e região'],
               ['/blog/oculos-ou-lentes', 'Óculos ou lentes de contato: o que considerar'],
+              ['/blog/conserto-de-oculos-em-curitiba', 'Conserto de óculos em Curitiba: quando vale consertar'],
               ['/faq', 'Perguntas frequentes'],
               ['/otica-sao-jose-dos-pinhais', 'Ótica em São José dos Pinhais'],
               ['/otica-colombo', 'Ótica em Colombo'],
