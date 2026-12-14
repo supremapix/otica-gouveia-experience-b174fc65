@@ -202,7 +202,7 @@
     },
     {
       "source": "/otica-parolin",
-      "destination": "/index.html"
+      "destination": "/otica-parolin.html"
     },
     {
       "source": "/otica-adrianopolis",
@@ -230,7 +230,7 @@
     },
     {
       "source": "/otica-vila-izabel",
-      "destination": "/index.html"
+      "destination": "/otica-vila-izabel.html"
     },
     {
       "source": "/otica-alto-da-gloria",
@@ -318,7 +318,7 @@
     },
     {
       "source": "/otica-lindoia",
-      "destination": "/index.html"
+      "destination": "/otica-lindoia.html"
     },
     {
       "source": "/otica-sao-joao",
@@ -326,7 +326,7 @@
     },
     {
       "source": "/otica-fanny",
-      "destination": "/index.html"
+      "destination": "/otica-fanny.html"
     },
     {
       "source": "/otica-sao-francisco",
@@ -346,7 +346,7 @@
     },
     {
       "source": "/otica-santa-quiteria",
-      "destination": "/index.html"
+      "destination": "/otica-santa-quiteria.html"
     },
     {
       "source": "/otica-mossungue",
@@ -394,7 +394,7 @@
     },
     {
       "source": "/otica-fazendinha",
-      "destination": "/index.html"
+      "destination": "/otica-fazendinha.html"
     },
     {
       "source": "/otica-pinheirinho-bairro",

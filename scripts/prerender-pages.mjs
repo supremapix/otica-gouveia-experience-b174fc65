@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba, renderBlogOculosOuLentes, renderHome, renderOticaAraucaria, renderOticaColombo, renderOticaPinhais, renderOticaSaoJoseDosPinhais, renderOticaFazendaRioGrande, renderFaq, renderContato, renderEntregasSitioCercado, renderProdutos, renderSobre, renderMapaDoSite, renderOticaCapaoRaso, renderOticaNovoMundo, renderOticaTatuquara, renderOticaCampoComprido, renderOticaUberaba, renderOticaGanchinho, renderBlogConsertoOculosCuritiba } from '../.prerender-pages/entry-pages.js';
+import { renderServicos, renderBarata, renderOticaCentro, renderLojaOculosPinheirinho, renderOticaUmbara, renderOticaSitioCercado, renderOticaBatel, renderOticaAguaVerde, renderOticaBoqueirao, renderOticaCIC, renderOticaCajuru, renderOticaPortao, renderOticaSantaFelicidade, renderOticaBacacheri, renderOticaReboucas, renderOticaHauer, renderOticaXaxim, renderOticasCentroCuritiba, renderBlogOculosOuLentes, renderHome, renderOticaAraucaria, renderOticaColombo, renderOticaPinhais, renderOticaSaoJoseDosPinhais, renderOticaFazendaRioGrande, renderFaq, renderContato, renderEntregasSitioCercado, renderProdutos, renderSobre, renderMapaDoSite, renderOticaCapaoRaso, renderOticaNovoMundo, renderOticaTatuquara, renderOticaCampoComprido, renderOticaUberaba, renderOticaGanchinho, renderBlogConsertoOculosCuritiba, renderOticaFazendinha, renderOticaFanny, renderOticaLindoia, renderOticaSantaQuiteria, renderOticaVilaIzabel, renderOticaParolin } from '../.prerender-pages/entry-pages.js';
 
 function writePage(renderFn, outFile) {
   const { body, head } = renderFn();
@@ -54,6 +54,12 @@ writePage(renderOticaTatuquara, 'dist/otica-tatuquara.html');
 writePage(renderOticaCampoComprido, 'dist/otica-campo-comprido.html');
 writePage(renderOticaUberaba, 'dist/otica-uberaba.html');
 writePage(renderOticaGanchinho, 'dist/otica-ganchinho.html');
+writePage(renderOticaFazendinha, 'dist/otica-fazendinha.html');
+writePage(renderOticaFanny, 'dist/otica-fanny.html');
+writePage(renderOticaLindoia, 'dist/otica-lindoia.html');
+writePage(renderOticaSantaQuiteria, 'dist/otica-santa-quiteria.html');
+writePage(renderOticaVilaIzabel, 'dist/otica-vila-izabel.html');
+writePage(renderOticaParolin, 'dist/otica-parolin.html');
 // Home por último: writePage lê dist/index.html como template a cada chamada,
 // então a home prerenderizada sobrescreve o shell SPA só depois das demais.
 writePage(renderHome, 'dist/index.html');
