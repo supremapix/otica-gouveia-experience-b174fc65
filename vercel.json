@@ -58,7 +58,7 @@
     },
     {
       "source": "/otica-bigorrilho",
-      "destination": "/index.html"
+      "destination": "/otica-bigorrilho.html"
     },
     {
       "source": "/otica-portao",
@@ -138,19 +138,19 @@
     },
     {
       "source": "/otica-cristo-rei",
-      "destination": "/index.html"
+      "destination": "/otica-cristo-rei.html"
     },
     {
       "source": "/otica-ecoville",
-      "destination": "/index.html"
+      "destination": "/otica-ecoville.html"
     },
     {
       "source": "/otica-jardim-botanico",
-      "destination": "/index.html"
+      "destination": "/otica-jardim-botanico.html"
     },
     {
       "source": "/otica-juveve",
-      "destination": "/index.html"
+      "destination": "/otica-juveve.html"
     },
     {
       "source": "/otica-capao-raso",
@@ -158,7 +158,7 @@
     },
     {
       "source": "/otica-jardim-das-americas",
-      "destination": "/index.html"
+      "destination": "/otica-jardim-das-americas.html"
     },
     {
       "source": "/otica-novo-mundo",

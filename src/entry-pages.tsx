@@ -46,6 +46,12 @@ import OticaLindoia from './pages/OticaLindoia';
 import OticaSantaQuiteria from './pages/OticaSantaQuiteria';
 import OticaVilaIzabel from './pages/OticaVilaIzabel';
 import OticaParolin from './pages/OticaParolin';
+import OticaBigorrilho from './pages/OticaBigorrilho';
+import OticaCristoRei from './pages/OticaCristoRei';
+import OticaEcoville from './pages/OticaEcoville';
+import OticaJardimBotanico from './pages/OticaJardimBotanico';
+import OticaJuveve from './pages/OticaJuveve';
+import OticaJardimDasAmericas from './pages/OticaJardimDasAmericas';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -229,4 +235,22 @@ export function renderOticaParolin() {
 }
 export function renderBlogConsertoOculosCuritiba() {
   return renderPage(BlogConsertoOculosCuritiba, '/blog/conserto-de-oculos-em-curitiba');
+}
+export function renderOticaBigorrilho() {
+  return renderPage(OticaBigorrilho, '/otica-bigorrilho');
+}
+export function renderOticaCristoRei() {
+  return renderPage(OticaCristoRei, '/otica-cristo-rei');
+}
+export function renderOticaEcoville() {
+  return renderPage(OticaEcoville, '/otica-ecoville');
+}
+export function renderOticaJardimBotanico() {
+  return renderPage(OticaJardimBotanico, '/otica-jardim-botanico');
+}
+export function renderOticaJuveve() {
+  return renderPage(OticaJuveve, '/otica-juveve');
+}
+export function renderOticaJardimDasAmericas() {
+  return renderPage(OticaJardimDasAmericas, '/otica-jardim-das-americas');
 }
