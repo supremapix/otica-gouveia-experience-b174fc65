@@ -166,7 +166,7 @@
     },
     {
       "source": "/otica-taruma",
-      "destination": "/index.html"
+      "destination": "/otica-taruma.html"
     },
     {
       "source": "/otica-tatuquara",
@@ -178,23 +178,23 @@
     },
     {
       "source": "/otica-hugo-lange",
-      "destination": "/index.html"
+      "destination": "/otica-hugo-lange.html"
     },
     {
       "source": "/otica-tingui",
-      "destination": "/index.html"
+      "destination": "/otica-tingui.html"
     },
     {
       "source": "/otica-merces",
-      "destination": "/index.html"
+      "destination": "/otica-merces.html"
     },
     {
       "source": "/otica-cabral",
-      "destination": "/index.html"
+      "destination": "/otica-cabral.html"
     },
     {
       "source": "/otica-alto-da-xv",
-      "destination": "/index.html"
+      "destination": "/otica-alto-da-xv.html"
     },
     {
       "source": "/otica-guabirotuba",
