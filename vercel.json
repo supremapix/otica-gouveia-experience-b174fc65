@@ -198,7 +198,7 @@
     },
     {
       "source": "/otica-guabirotuba",
-      "destination": "/index.html"
+      "destination": "/otica-guabirotuba.html"
     },
     {
       "source": "/otica-parolin",
@@ -222,7 +222,7 @@
     },
     {
       "source": "/otica-abranches",
-      "destination": "/index.html"
+      "destination": "/otica-abranches.html"
     },
     {
       "source": "/otica-uberaba",
@@ -234,7 +234,7 @@
     },
     {
       "source": "/otica-alto-da-gloria",
-      "destination": "/index.html"
+      "destination": "/otica-alto-da-gloria.html"
     },
     {
       "source": "/otica-pilarzinho",
@@ -270,7 +270,7 @@
     },
     {
       "source": "/otica-bairro-alto",
-      "destination": "/index.html"
+      "destination": "/otica-bairro-alto.html"
     },
     {
       "source": "/otica-boa-vista",
@@ -354,7 +354,7 @@
     },
     {
       "source": "/otica-seminario",
-      "destination": "/index.html"
+      "destination": "/otica-seminario.html"
     },
     {
       "source": "/otica-barreirinha",
@@ -366,7 +366,7 @@
     },
     {
       "source": "/otica-sao-lourenco",
-      "destination": "/index.html"
+      "destination": "/otica-sao-lourenco.html"
     },
     {
       "source": "/otica-riviera",

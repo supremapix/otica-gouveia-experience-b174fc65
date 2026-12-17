@@ -58,6 +58,12 @@ import OticaCabral from './pages/OticaCabral';
 import OticaAltoDaXV from './pages/OticaAltoDaXV';
 import OticaHugoLange from './pages/OticaHugoLange';
 import OticaTingui from './pages/OticaTingui';
+import OticaAbranches from './pages/OticaAbranches';
+import OticaAltoDaGloria from './pages/OticaAltoDaGloria';
+import OticaBairroAlto from './pages/OticaBairroAlto';
+import OticaGuabirotuba from './pages/OticaGuabirotuba';
+import OticaSaoLourenco from './pages/OticaSaoLourenco';
+import OticaSeminario from './pages/OticaSeminario';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -283,4 +289,28 @@ export function renderOticaHugoLange() {
 
 export function renderOticaTingui() {
   return renderPage(OticaTingui, '/otica-tingui');
+}
+
+export function renderOticaAbranches() {
+  return renderPage(OticaAbranches, '/otica-abranches');
+}
+
+export function renderOticaAltoDaGloria() {
+  return renderPage(OticaAltoDaGloria, '/otica-alto-da-gloria');
+}
+
+export function renderOticaBairroAlto() {
+  return renderPage(OticaBairroAlto, '/otica-bairro-alto');
+}
+
+export function renderOticaGuabirotuba() {
+  return renderPage(OticaGuabirotuba, '/otica-guabirotuba');
+}
+
+export function renderOticaSaoLourenco() {
+  return renderPage(OticaSaoLourenco, '/otica-sao-lourenco');
+}
+
+export function renderOticaSeminario() {
+  return renderPage(OticaSeminario, '/otica-seminario');
 }
