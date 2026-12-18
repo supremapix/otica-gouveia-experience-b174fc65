@@ -80,10 +80,10 @@ writePage(renderOticaSaoLourenco, 'dist/otica-sao-lourenco.html');
 writePage(renderOticaSeminario, 'dist/otica-seminario.html');
 // Home por último: writePage lê dist/index.html como template a cada chamada,
 // então a home prerenderizada sobrescreve o shell SPA só depois das demais.
-writePage(renderHome, 'dist/index.html');
 writePage(renderOticaAdrianopolis, 'dist/otica-adrianopolis.html');
 writePage(renderOticaAgudosDoSul, 'dist/otica-agudos-do-sul.html');
 writePage(renderOticaAlmiranteTamandare, 'dist/otica-almirante-tamandare.html');
 writePage(renderOticaAtuba, 'dist/otica-atuba.html');
 writePage(renderOticaAugusta, 'dist/otica-augusta.html');
 writePage(renderOticaBalsaNova, 'dist/otica-balsa-nova.html');
+writePage(renderHome, 'dist/index.html');
