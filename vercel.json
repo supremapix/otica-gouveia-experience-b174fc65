@@ -134,7 +134,7 @@
     },
     {
       "source": "/otica-campina-grande-do-sul",
-      "destination": "/index.html"
+      "destination": "/otica-campina-grande-do-sul.html"
     },
     {
       "source": "/otica-cristo-rei",
@@ -246,7 +246,7 @@
     },
     {
       "source": "/otica-bocaiuva-do-sul",
-      "destination": "/index.html"
+      "destination": "/otica-bocaiuva-do-sul.html"
     },
     {
       "source": "/otica-itaperucu",
@@ -274,11 +274,11 @@
     },
     {
       "source": "/otica-boa-vista",
-      "destination": "/index.html"
+      "destination": "/otica-boa-vista.html"
     },
     {
       "source": "/otica-bom-retiro",
-      "destination": "/index.html"
+      "destination": "/otica-bom-retiro.html"
     },
     {
       "source": "/otica-orleans",
@@ -334,7 +334,7 @@
     },
     {
       "source": "/otica-barigui",
-      "destination": "/index.html"
+      "destination": "/otica-barigui.html"
     },
     {
       "source": "/otica-centro-civico",
@@ -358,7 +358,7 @@
     },
     {
       "source": "/otica-barreirinha",
-      "destination": "/index.html"
+      "destination": "/otica-barreirinha.html"
     },
     {
       "source": "/otica-santo-inacio",
