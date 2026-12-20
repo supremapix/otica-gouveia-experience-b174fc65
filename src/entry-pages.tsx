@@ -76,6 +76,12 @@ import OticaBoaVista from './pages/OticaBoaVista';
 import OticaBocaiuvaDoSul from './pages/OticaBocaiuvaDoSul';
 import OticaBomRetiro from './pages/OticaBomRetiro';
 import OticaCampinaGrandeDoSul from './pages/OticaCampinaGrandeDoSul';
+import OticaCampoDeSantana from './pages/OticaCampoDeSantana';
+import OticaCampoDoTenente from './pages/OticaCampoDoTenente';
+import OticaCampoLargo from './pages/OticaCampoLargo';
+import OticaCampoMagro from './pages/OticaCampoMagro';
+import OticaCapaoDaImbuia from './pages/OticaCapaoDaImbuia';
+import OticaCascatinha from './pages/OticaCascatinha';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -375,3 +381,26 @@ export function renderOticaCampinaGrandeDoSul() {
   return renderPage(OticaCampinaGrandeDoSul, '/otica-campina-grande-do-sul');
 }
 
+export function renderOticaCampoDeSantana() {
+  return renderPage(OticaCampoDeSantana, '/otica-campo-de-santana');
+}
+
+export function renderOticaCampoDoTenente() {
+  return renderPage(OticaCampoDoTenente, '/otica-campo-do-tenente');
+}
+
+export function renderOticaCampoLargo() {
+  return renderPage(OticaCampoLargo, '/otica-campo-largo');
+}
+
+export function renderOticaCampoMagro() {
+  return renderPage(OticaCampoMagro, '/otica-campo-magro');
+}
+
+export function renderOticaCapaoDaImbuia() {
+  return renderPage(OticaCapaoDaImbuia, '/otica-capao-da-imbuia');
+}
+
+export function renderOticaCascatinha() {
+  return renderPage(OticaCascatinha, '/otica-cascatinha');
+}
