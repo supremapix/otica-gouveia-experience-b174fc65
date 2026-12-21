@@ -214,11 +214,11 @@
     },
     {
       "source": "/otica-contenda",
-      "destination": "/index.html"
+      "destination": "/otica-contenda.html"
     },
     {
       "source": "/otica-lapa",
-      "destination": "/index.html"
+      "destination": "/otica-lapa.html"
     },
     {
       "source": "/otica-abranches",
@@ -250,7 +250,7 @@
     },
     {
       "source": "/otica-itaperucu",
-      "destination": "/index.html"
+      "destination": "/otica-itaperucu.html"
     },
     {
       "source": "/otica-rio-branco-do-sul",
@@ -294,11 +294,11 @@
     },
     {
       "source": "/otica-cerro-azul",
-      "destination": "/index.html"
+      "destination": "/otica-cerro-azul.html"
     },
     {
       "source": "/otica-doutor-ulysses",
-      "destination": "/index.html"
+      "destination": "/otica-doutor-ulysses.html"
     },
     {
       "source": "/otica-pien",
@@ -338,7 +338,7 @@
     },
     {
       "source": "/otica-centro-civico",
-      "destination": "/index.html"
+      "destination": "/otica-centro-civico.html"
     },
     {
       "source": "/otica-capao-da-imbuia",

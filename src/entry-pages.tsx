@@ -82,6 +82,12 @@ import OticaCampoLargo from './pages/OticaCampoLargo';
 import OticaCampoMagro from './pages/OticaCampoMagro';
 import OticaCapaoDaImbuia from './pages/OticaCapaoDaImbuia';
 import OticaCascatinha from './pages/OticaCascatinha';
+import OticaCentroCivico from './pages/OticaCentroCivico';
+import OticaCerroAzul from './pages/OticaCerroAzul';
+import OticaContenda from './pages/OticaContenda';
+import OticaDoutorUlysses from './pages/OticaDoutorUlysses';
+import OticaItaperucu from './pages/OticaItaperucu';
+import OticaLapa from './pages/OticaLapa';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -403,4 +409,28 @@ export function renderOticaCapaoDaImbuia() {
 
 export function renderOticaCascatinha() {
   return renderPage(OticaCascatinha, '/otica-cascatinha');
+}
+
+export function renderOticaCentroCivico() {
+  return renderPage(OticaCentroCivico, '/otica-centro-civico');
+}
+
+export function renderOticaCerroAzul() {
+  return renderPage(OticaCerroAzul, '/otica-cerro-azul');
+}
+
+export function renderOticaContenda() {
+  return renderPage(OticaContenda, '/otica-contenda');
+}
+
+export function renderOticaDoutorUlysses() {
+  return renderPage(OticaDoutorUlysses, '/otica-doutor-ulysses');
+}
+
+export function renderOticaItaperucu() {
+  return renderPage(OticaItaperucu, '/otica-itaperucu');
+}
+
+export function renderOticaLapa() {
+  return renderPage(OticaLapa, '/otica-lapa');
 }
