@@ -88,6 +88,12 @@ import OticaContenda from './pages/OticaContenda';
 import OticaDoutorUlysses from './pages/OticaDoutorUlysses';
 import OticaItaperucu from './pages/OticaItaperucu';
 import OticaLapa from './pages/OticaLapa';
+import OticaMandirituba from './pages/OticaMandirituba';
+import OticaMossungue from './pages/OticaMossungue';
+import OticaNeoVille from './pages/OticaNeoVille';
+import OticaOrleans from './pages/OticaOrleans';
+import OticaPien from './pages/OticaPien';
+import OticaPilarzinho from './pages/OticaPilarzinho';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -433,4 +439,27 @@ export function renderOticaItaperucu() {
 
 export function renderOticaLapa() {
   return renderPage(OticaLapa, '/otica-lapa');
+}
+export function renderOticaMandirituba() {
+  return renderPage(OticaMandirituba, '/otica-mandirituba');
+}
+
+export function renderOticaMossungue() {
+  return renderPage(OticaMossungue, '/otica-mossungue');
+}
+
+export function renderOticaNeoVille() {
+  return renderPage(OticaNeoVille, '/otica-neo-ville');
+}
+
+export function renderOticaOrleans() {
+  return renderPage(OticaOrleans, '/otica-orleans');
+}
+
+export function renderOticaPien() {
+  return renderPage(OticaPien, '/otica-pien');
+}
+
+export function renderOticaPilarzinho() {
+  return renderPage(OticaPilarzinho, '/otica-pilarzinho');
 }

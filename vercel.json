@@ -102,7 +102,7 @@
     },
     {
       "source": "/otica-neo-ville",
-      "destination": "/index.html"
+      "destination": "/otica-neo-ville.html"
     },
     {
       "source": "/otica-vila-sandra",
@@ -130,7 +130,7 @@
     },
     {
       "source": "/otica-mandirituba",
-      "destination": "/index.html"
+      "destination": "/otica-mandirituba.html"
     },
     {
       "source": "/otica-campina-grande-do-sul",
@@ -238,7 +238,7 @@
     },
     {
       "source": "/otica-pilarzinho",
-      "destination": "/index.html"
+      "destination": "/otica-pilarzinho.html"
     },
     {
       "source": "/otica-santa-candida",
@@ -282,7 +282,7 @@
     },
     {
       "source": "/otica-orleans",
-      "destination": "/index.html"
+      "destination": "/otica-orleans.html"
     },
     {
       "source": "/otica-agudos-do-sul",
@@ -302,7 +302,7 @@
     },
     {
       "source": "/otica-pien",
-      "destination": "/index.html"
+      "destination": "/otica-pien.html"
     },
     {
       "source": "/otica-quitandinha",
@@ -350,7 +350,7 @@
     },
     {
       "source": "/otica-mossungue",
-      "destination": "/index.html"
+      "destination": "/otica-mossungue.html"
     },
     {
       "source": "/otica-seminario",
