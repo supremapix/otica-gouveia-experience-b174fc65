@@ -94,6 +94,12 @@ import OticaNeoVille from './pages/OticaNeoVille';
 import OticaOrleans from './pages/OticaOrleans';
 import OticaPien from './pages/OticaPien';
 import OticaPilarzinho from './pages/OticaPilarzinho';
+import OticaPiraquara from './pages/OticaPiraquara';
+import OticaQuatroBarras from './pages/OticaQuatroBarras';
+import OticaQuitandinha from './pages/OticaQuitandinha';
+import OticaRioBrancoDoSul from './pages/OticaRioBrancoDoSul';
+import OticaRioNegro from './pages/OticaRioNegro';
+import OticaRiviera from './pages/OticaRiviera';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -462,4 +468,28 @@ export function renderOticaPien() {
 
 export function renderOticaPilarzinho() {
   return renderPage(OticaPilarzinho, '/otica-pilarzinho');
+}
+
+export function renderOticaPiraquara() {
+  return renderPage(OticaPiraquara, '/otica-piraquara');
+}
+
+export function renderOticaQuatroBarras() {
+  return renderPage(OticaQuatroBarras, '/otica-quatro-barras');
+}
+
+export function renderOticaQuitandinha() {
+  return renderPage(OticaQuitandinha, '/otica-quitandinha');
+}
+
+export function renderOticaRioBrancoDoSul() {
+  return renderPage(OticaRioBrancoDoSul, '/otica-rio-branco-do-sul');
+}
+
+export function renderOticaRioNegro() {
+  return renderPage(OticaRioNegro, '/otica-rio-negro');
+}
+
+export function renderOticaRiviera() {
+  return renderPage(OticaRiviera, '/otica-riviera');
 }

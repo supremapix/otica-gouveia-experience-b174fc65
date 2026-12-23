@@ -114,7 +114,7 @@
     },
     {
       "source": "/otica-piraquara",
-      "destination": "/index.html"
+      "destination": "/otica-piraquara.html"
     },
     {
       "source": "/otica-campo-largo",
@@ -126,7 +126,7 @@
     },
     {
       "source": "/otica-quatro-barras",
-      "destination": "/index.html"
+      "destination": "/otica-quatro-barras.html"
     },
     {
       "source": "/otica-mandirituba",
@@ -254,7 +254,7 @@
     },
     {
       "source": "/otica-rio-branco-do-sul",
-      "destination": "/index.html"
+      "destination": "/otica-rio-branco-do-sul.html"
     },
     {
       "source": "/otica-campo-magro",
@@ -306,11 +306,11 @@
     },
     {
       "source": "/otica-quitandinha",
-      "destination": "/index.html"
+      "destination": "/otica-quitandinha.html"
     },
     {
       "source": "/otica-rio-negro",
-      "destination": "/index.html"
+      "destination": "/otica-rio-negro.html"
     },
     {
       "source": "/otica-tunas-do-parana",
@@ -370,7 +370,7 @@
     },
     {
       "source": "/otica-riviera",
-      "destination": "/index.html"
+      "destination": "/otica-riviera.html"
     },
     {
       "source": "/otica-campo-de-santana",
