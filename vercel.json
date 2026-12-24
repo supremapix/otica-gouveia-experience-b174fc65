@@ -242,7 +242,7 @@
     },
     {
       "source": "/otica-santa-candida",
-      "destination": "/index.html"
+      "destination": "/otica-santa-candida.html"
     },
     {
       "source": "/otica-bocaiuva-do-sul",
@@ -262,7 +262,7 @@
     },
     {
       "source": "/otica-tijucas-do-sul",
-      "destination": "/index.html"
+      "destination": "/otica-tijucas-do-sul.html"
     },
     {
       "source": "/otica-atuba",
@@ -322,7 +322,7 @@
     },
     {
       "source": "/otica-sao-joao",
-      "destination": "/index.html"
+      "destination": "/otica-sao-joao.html"
     },
     {
       "source": "/otica-fanny",
@@ -330,7 +330,7 @@
     },
     {
       "source": "/otica-sao-francisco",
-      "destination": "/index.html"
+      "destination": "/otica-sao-francisco.html"
     },
     {
       "source": "/otica-barigui",
@@ -362,7 +362,7 @@
     },
     {
       "source": "/otica-santo-inacio",
-      "destination": "/index.html"
+      "destination": "/otica-santo-inacio.html"
     },
     {
       "source": "/otica-sao-lourenco",
@@ -406,7 +406,7 @@
     },
     {
       "source": "/otica-terminal-sitio-cercado",
-      "destination": "/index.html"
+      "destination": "/otica-terminal-sitio-cercado.html"
     },
     {
       "source": "/oticas-no-centro-de-curitiba",
