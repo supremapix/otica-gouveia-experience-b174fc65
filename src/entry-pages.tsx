@@ -106,6 +106,10 @@ import OticaSaoFrancisco from './pages/OticaSaoFrancisco';
 import OticaSaoJoao from './pages/OticaSaoJoao';
 import TerminalSitioCercado from './pages/TerminalSitioCercado';
 import OticaTijucasDoSul from './pages/OticaTijucasDoSul';
+import OticaTunasDoParana from './pages/OticaTunasDoParana';
+import OticaVilaFormosa from './pages/OticaVilaFormosa';
+import OticaVilaGuaira from './pages/OticaVilaGuaira';
+import OticaVilaSandra from './pages/OticaVilaSandra';
 
 function renderPage(Page: ComponentType, location: string) {
   const context: { helmet?: HelmetServerState } = {};
@@ -523,4 +527,20 @@ export function renderOticaTerminalSitioCercado() {
 
 export function renderOticaTijucasDoSul() {
   return renderPage(OticaTijucasDoSul, '/otica-tijucas-do-sul');
+}
+
+export function renderOticaTunasDoParana() {
+  return renderPage(OticaTunasDoParana, '/otica-tunas-do-parana');
+}
+
+export function renderOticaVilaFormosa() {
+  return renderPage(OticaVilaFormosa, '/otica-vila-formosa');
+}
+
+export function renderOticaVilaGuaira() {
+  return renderPage(OticaVilaGuaira, '/otica-vila-guaira');
+}
+
+export function renderOticaVilaSandra() {
+  return renderPage(OticaVilaSandra, '/otica-vila-sandra');
 }

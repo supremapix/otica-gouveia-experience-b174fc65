@@ -106,11 +106,11 @@
     },
     {
       "source": "/otica-vila-sandra",
-      "destination": "/index.html"
+      "destination": "/otica-vila-sandra.html"
     },
     {
       "source": "/otica-vila-formosa",
-      "destination": "/index.html"
+      "destination": "/otica-vila-formosa.html"
     },
     {
       "source": "/otica-piraquara",
@@ -314,7 +314,7 @@
     },
     {
       "source": "/otica-tunas-do-parana",
-      "destination": "/index.html"
+      "destination": "/otica-tunas-do-parana.html"
     },
     {
       "source": "/otica-lindoia",
@@ -386,7 +386,7 @@
     },
     {
       "source": "/otica-vila-guaira",
-      "destination": "/index.html"
+      "destination": "/otica-vila-guaira.html"
     },
     {
       "source": "/otica-ganchinho",
