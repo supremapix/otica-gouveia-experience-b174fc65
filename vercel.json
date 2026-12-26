@@ -451,6 +451,10 @@
     {
       "source": "/blog/conserto-de-oculos-em-curitiba",
       "destination": "/blog/conserto-de-oculos-em-curitiba.html"
+    },
+    {
+      "source": "/blog/como-escolher-oculos-de-grau-em-curitiba",
+      "destination": "/blog/como-escolher-oculos-de-grau-em-curitiba.html"
     }
   ],
   "headers": [

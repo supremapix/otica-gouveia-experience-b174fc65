@@ -56,6 +56,12 @@ const pageContent: Record<string, PageContactContent> = {
     action: 'Consultar produtos com a equipe',
     message: 'Olá! Li o artigo sobre óculos e lentes no site da Ótica Gouveia e gostaria de consultar os produtos da loja.',
   },
+  '/blog/como-escolher-oculos-de-grau-em-curitiba': {
+    title: 'Compare opções de óculos de grau',
+    description: 'Leve a receita e os óculos atuais. Converse sobre as armações, as especificações das lentes e o orçamento completo antes de fechar o pedido.',
+    action: 'Consultar armações e lentes',
+    message: 'Olá! Li o guia de óculos de grau da Ótica Gouveia e gostaria de consultar armações, lentes e orçamento.',
+  },
   '/conserto-oculos-sitio-cercado': {
     title: 'Consulte a avaliação dos seus óculos',
     description: 'Mora no Sítio Cercado e precisa de ajuste ou manutenção? Converse sobre a avaliação na Rua Nicola Pellanda, 1286. A equipe confirma a possibilidade do serviço, o valor e o prazo.',

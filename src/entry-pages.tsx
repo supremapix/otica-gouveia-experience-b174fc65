@@ -22,6 +22,7 @@ import OticaXaxim from './pages/OticaXaxim';
 import OticasCentroCuritiba from './pages/OticasCentroCuritiba';
 import BlogOculosOuLentes from './pages/BlogOculosOuLentes';
 import BlogConsertoOculosCuritiba from './pages/BlogConsertoOculosCuritiba';
+import BlogEscolherOculosGrauCuritiba from './pages/BlogEscolherOculosGrauCuritiba';
 import Index from './pages/Index';
 import OticaAraucaria from './pages/OticaAraucaria';
 import OticaColombo from './pages/OticaColombo';
@@ -543,4 +544,8 @@ export function renderOticaVilaGuaira() {
 
 export function renderOticaVilaSandra() {
   return renderPage(OticaVilaSandra, '/otica-vila-sandra');
+}
+
+export function renderBlogEscolherOculosGrauCuritiba() {
+  return renderPage(BlogEscolherOculosGrauCuritiba, '/blog/como-escolher-oculos-de-grau-em-curitiba');
 }
