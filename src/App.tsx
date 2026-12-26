@@ -12,6 +12,7 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import BlogOculosOuLentes from "./pages/BlogOculosOuLentes";
 import BlogConsertoOculosCuritiba from "./pages/BlogConsertoOculosCuritiba";
+import BlogEscolherOculosGrauCuritiba from "./pages/BlogEscolherOculosGrauCuritiba";
 import LojaOculosPinheirinho from "./pages/LojaOculosPinheirinho";
 import LojaOculosPinheirinho15565 from "./pages/LojaOculosPinheirinho15565";
 import OticaSitioCercado from "./pages/OticaSitioCercado";
@@ -273,6 +274,7 @@ const App = () => (
             <Route path="/mapa-do-site" element={<MapaDoSite />} />
             <Route path="/blog/oculos-ou-lentes" element={<BlogOculosOuLentes />} />
             <Route path="/blog/conserto-de-oculos-em-curitiba" element={<BlogConsertoOculosCuritiba />} />
+            <Route path="/blog/como-escolher-oculos-de-grau-em-curitiba" element={<BlogEscolherOculosGrauCuritiba />} />
 
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<RedirectHandler />} />

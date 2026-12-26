@@ -26,6 +26,7 @@ export const servicoRoutes: SiteRoute[] = [
 
 export const blogRoutes: SiteRoute[] = [
   { path: "/blog/oculos-ou-lentes", label: "Óculos ou Lentes de Contato: qual escolher?" },
+  { path: "/blog/como-escolher-oculos-de-grau-em-curitiba", label: "Como escolher óculos de grau em Curitiba" },
 ];
 
 export const localRoutes: SiteRoute[] = [
